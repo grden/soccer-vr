@@ -9,6 +9,16 @@
 [Mm]emoryCaptures/
 [Rr]ecordings/
 
+# Unity build outputs and generated debug artifacts
+*.apk
+*.aab
+*.unitypackage
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+*_BurstDebugInformation_DoNotShip/
+Assets/_Recovery/
+Assets/Screenshots.meta
+Assets/Screenshots/
+
 # Addressables and generated data
 Assets/AddressableAssetsData/*/*.bin*
 
@@ -33,3 +43,7 @@ Assets/AddressableAssetsData/*/*.bin*
 # Local agent/tooling state
 .claude/
 .codex/
+.utmp/
+
+# Local reference/prototype material not needed by the Unity project
+_reference/
